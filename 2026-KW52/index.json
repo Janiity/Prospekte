@@ -1,0 +1,75 @@
+{
+  "erstellt": "2026-12-21T05:06:15",
+  "kalenderwoche": "2026-KW52",
+  "ort": "56470 Bad Marienberg",
+  "haendler": {
+    "lidl": {
+      "name": "Lidl",
+      "ok": true,
+      "fehler": null,
+      "quelle": "https://endpoints.leaflets.schwarz/v4/overview?client_locale=lidl/de-DE&store_id=DE06535",
+      "prospekte": [
+        {
+          "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a274ce-36e9-7849-af69-8500b7300c5f/Aktionsprospekt-21-12-2026-26-12-2026-01.pdf",
+          "datei": "out/2026-KW52/lidl/lidl_kw52.pdf",
+          "titel": "Aktionsprospekt 21.12.2026 – 26.12.2026"
+        }
+      ]
+    },
+    "aldi-sued": {
+      "name": "ALDI SÜD",
+      "ok": true,
+      "fehler": null,
+      "quelle": "https://www.aldi-sued.de/prospekte",
+      "hinweis": "Übersicht HTTP 403, 0 Links",
+      "prospekte": [
+        {
+          "pdf": "https://view.publitas.com/73714/3601583/pdfs/5f415075-c3bb-4e49-b2a7-7a3d5da28cea.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27ALDI%2520S%25C3%259CD%2520Prospekt%253A%2520aktuelle%2520Angebote.pdf",
+          "datei": "out/2026-KW52/aldi-sued/aldi-sued_kw52.pdf",
+          "prospekt": "https://prospekt.aldi-sued.de/kw52-26-op-mp"
+        }
+      ]
+    },
+    "rewe": {
+      "name": "REWE",
+      "ok": true,
+      "fehler": null,
+      "quelle": "https://services.publitas.com/rewe/publications?week=52&wwident=1761545&feature=download",
+      "prospekte": [
+        {
+          "pdf": "https://view.publitas.com/89773/3624874/pdfs/c5077704-7b5b-4fe1-bc89-0246f2b2c5e4.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27REWE%2520Markt%2520GmbH%2520-%2520rewe_2026_wk52_1761545_v1.pdf",
+          "datei": "out/2026-KW52/rewe/rewe_kw52.pdf",
+          "prospekt": "https://view.publitas.com/rewe-markt/rewe_2026_wk52_1761545_v1/?feature=download&publitas_embed=maximized"
+        }
+      ]
+    },
+    "netto": {
+      "name": "Netto Marken-Discount",
+      "ok": true,
+      "fehler": null,
+      "quelle": "https://www.netto-online.de/ueber-netto/Online-Prospekte.chtm?stores_id=6835",
+      "hinweis": "netto-online.de HTTP 403",
+      "prospekte": [
+        {
+          "pdf": "https://view.publitas.com/100989/3621224/pdfs/3c3b3cfe-4bdd-4df2-9f0b-349b51e87fa3.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Wochenprospekte%2520-%2520hz52_kess.pdf",
+          "datei": "out/2026-KW52/netto/netto_kw52.pdf",
+          "prospekt": "https://wochenprospekt.netto-online.de/hz52_kess/?storeid=6835"
+        }
+      ]
+    },
+    "edeka": {
+      "name": "EDEKA",
+      "ok": true,
+      "fehler": null,
+      "quelle": "https://www.edeka.de/maerkte/070380/prospekte/",
+      "hinweis": "Marktseite HTTP 403, 0 Kataloge",
+      "prospekte": [
+        {
+          "pdf": "https://blaetterkatalog.edeka.de/RHEINRUHR/0380/blaetterkatalog/pdf/complete.pdf",
+          "datei": "out/2026-KW52/edeka/edeka_0380_kw52.pdf",
+          "name": "0380"
+        }
+      ]
+    }
+  }
+}
